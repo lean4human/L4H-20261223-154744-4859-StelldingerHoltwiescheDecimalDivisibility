@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-154744-4859-StelldingerHoltwiescheDecimalDivisibility",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7",
+      "source": {
+        "revision": "73336aa9608714a922d99eea59228dc08a7de217",
+        "path": "README.md",
+        "sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6",
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line seven, divisibility theorem with one exception.",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche state and prove the theorem in OEIS A401045. The argument separates the exceptional prime five from the other possible final digits."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. The least member of $R$ is $4$, with $4^2=5+11$. Every $k\\in R$ other than $4$ satisfies $10\\mid k$ and $100\\mid k^2$.",
+          "title": "The last digit of a square root from a pair of primes differing by six",
+          "value": "The theorem determines the exceptional root and the divisibility of both the root and its square."
+        },
+        "zh": {
+          "statement": "设 $R$ 为所有能使 $k^2=p+(p+6)$ 成立的正整数 $k$ 组成的集合，其中 $p$ 和 $p+6$ 都是素数。集合 $R$ 的最小元素是 $4$，对应 $4^2=5+11$。对任意 $k\\in R$，只要 $k\\ne4$，就有 $10\\mid k$ 且 $100\\mid k^2$。",
+          "title": "两个相差六的素数之和的整数平方根的末位",
+          "value": "定理确定唯一的例外，并给出其余各项及其平方的整除性质。"
+        }
+      }
+    }
+  }
 }
