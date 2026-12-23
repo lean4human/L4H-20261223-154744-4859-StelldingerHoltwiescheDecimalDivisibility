@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7",
-      "source": {
-        "revision": "73336aa9608714a922d99eea59228dc08a7de217",
-        "path": "README.md",
-        "sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6",
-        "authors": [
-          "Peer Stelldinger",
-          "Anna Kathrin Holtwiesche"
-        ],
-        "locator": "OEIS A401045, revision thirty eight, line seven, divisibility theorem with one exception.",
-        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche state and prove the theorem in OEIS A401045. The argument separates the exceptional prime five from the other possible final digits."
-      },
       "reading": {
         "en": {
           "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. The least member of $R$ is $4$, with $4^2=5+11$. Every $k\\in R$ other than $4$ satisfies $10\\mid k$ and $100\\mid k^2$.",
@@ -36,7 +23,44 @@
           "title": "两个相差六的素数之和的整数平方根的末位",
           "value": "定理确定唯一的例外，并给出其余各项及其平方的整除性质。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+        "correspondence": {
+          "conclusion": "The least root is four and all other roots and their squares obey both divisibilities.",
+          "correspondence": "The membership and lower bound give the first term. The second universal quantifier excludes that term alone. The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+          "definitions": "Use positive integer roots. The two primes may have other primes between them.",
+          "hypotheses": "Every prime pair of difference six with a square sum.",
+          "reviewer": "site-review--57GbzrOypmJ0wJuWeLPbm3MBbhaKwHwKjv66s4gYMs",
+          "scope": "The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+          "source_statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. The least member of $R$ is $4$, with $4^2=5+11$. Every $k\\in R$ other than $4$ satisfies $10\\mid k$ and $100\\mid k^2$."
+        },
+        "dependencies": "Natural numbers and primes. Additional definitions as stated in the file. The conditional item uses polynomial evaluation, residues, real logarithms and limits.",
+        "domains": "Use positive integer roots. The two primes may have other primes between them.",
+        "evidence": {
+          "audit_sha256": "e7b140eda43d5f23bbcf308336787d7920156d12bed9c1c942611626f317e6b9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "549c7376a6d2c4d6b3a74cba7ff6ee467616860e8c8fa4501634370efce56c08"
+        },
+        "nonvacuity": "The primes five and eleven give root four. The next pair is forty seven and fifty three.",
+        "preparer": "site-publication-73336aa9608714a922d99eea59228dc08a7de217",
+        "reviewer": "site-review--57GbzrOypmJ0wJuWeLPbm3MBbhaKwHwKjv66s4gYMs",
+        "source_sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6",
+        "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7"
+      },
+      "source": {
+        "authors": [
+          "Peer Stelldinger",
+          "Anna Kathrin Holtwiesche"
+        ],
+        "locator": "OEIS A401045, revision thirty eight, line seven, divisibility theorem with one exception.",
+        "path": "README.md",
+        "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche state and prove the theorem in OEIS A401045. The argument separates the exceptional prime five from the other possible final digits.",
+        "revision": "73336aa9608714a922d99eea59228dc08a7de217",
+        "sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6"
+      },
+      "state": "ready",
+      "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7"
     }
   }
 }

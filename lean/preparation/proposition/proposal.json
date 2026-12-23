@@ -1,0 +1,106 @@
+{
+  "clauses": [
+    {
+      "excerpt": "with p and p+6 prime",
+      "id": "both",
+      "lean_fragment": "p.Prime ∧ (p + 6).Prime",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k^2 = p + (p+6)",
+      "id": "sum",
+      "lean_fragment": "k ^ 2 = p + (p + 6)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(1) = 4",
+      "id": "exception",
+      "lean_fragment": "sixRoot 4 ∧ (∀ k : ℕ, sixRoot k → 4 ≤ k)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "all terms except a(1) = 4",
+      "id": "rest",
+      "lean_fragment": "sixRoot k → k ≠ 4",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "divisible by 10",
+      "id": "ten",
+      "lean_fragment": "10 ∣ k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "k^2 is divisible by 100",
+      "id": "hundred",
+      "lean_fragment": "100 ∣ k ^ 2",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-73336aa9608714a922d99eea59228dc08a7de217",
+  "reading": {
+    "en": {
+      "contribution": "The theorem determines the exceptional root and the divisibility of both the root and its square.",
+      "credit": "Peer Stelldinger and Anna Kathrin Holtwiesche state and prove the theorem in OEIS A401045. The argument separates the exceptional prime five from the other possible final digits.",
+      "motivation": "Why is the first term the only exception to divisibility by ten?",
+      "statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. The least member of $R$ is $4$, with $4^2=5+11$. Every $k\\in R$ other than $4$ satisfies $10\\mid k$ and $100\\mid k^2$.",
+      "title": "The last digit of a square root from a pair of primes differing by six"
+    },
+    "zh": {
+      "contribution": "定理确定唯一的例外，并给出其余各项及其平方的整除性质。",
+      "credit": "Peer Stelldinger 和 Anna Kathrin Holtwiesche 在 OEIS A401045 中陈述并证明这条定理。原文将素数五单独列出，再考察其他素数的末位。",
+      "motivation": "为什么只有第一项不被十整除？",
+      "statement": "设 $R$ 为所有能使 $k^2=p+(p+6)$ 成立的正整数 $k$ 组成的集合，其中 $p$ 和 $p+6$ 都是素数。集合 $R$ 的最小元素是 $4$，对应 $4^2=5+11$。对任意 $k\\in R$，只要 $k\\ne4$，就有 $10\\mid k$ 且 $100\\mid k^2$。",
+      "title": "两个相差六的素数之和的整数平方根的末位"
+    }
+  },
+  "repository": "lean4human/L4H-20261223-154744-4859-StelldingerHoltwiescheDecimalDivisibility",
+  "review_scope": {
+    "boundary_cases": "The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+    "correspondence": {
+      "conclusion": "The least root is four and all other roots and their squares obey both divisibilities.",
+      "correspondence": "The membership and lower bound give the first term. The second universal quantifier excludes that term alone. The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+      "definitions": "Use positive integer roots. The two primes may have other primes between them.",
+      "hypotheses": "Every prime pair of difference six with a square sum.",
+      "reviewer": "site-review--57GbzrOypmJ0wJuWeLPbm3MBbhaKwHwKjv66s4gYMs",
+      "scope": "The written proof treats primes two and three separately, includes five, and checks every possible last digit above five.",
+      "source_statement": "Let $R$ consist of all positive integers $k$ such that $k^2=p+(p+6)$ for some prime $p$ with $p+6$ prime. The least member of $R$ is $4$, with $4^2=5+11$. Every $k\\in R$ other than $4$ satisfies $10\\mid k$ and $100\\mid k^2$."
+    },
+    "dependencies": "Natural numbers and primes. Additional definitions as stated in the file. The conditional item uses polynomial evaluation, residues, real logarithms and limits.",
+    "domains": "Use positive integer roots. The two primes may have other primes between them.",
+    "nonvacuity": "The primes five and eleven give root four. The next pair is forty seven and fifty three.",
+    "preparer": "site-publication-73336aa9608714a922d99eea59228dc08a7de217",
+    "reviewer": "site-review--57GbzrOypmJ0wJuWeLPbm3MBbhaKwHwKjv66s4gYMs",
+    "source_sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6",
+    "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Peer Stelldinger",
+      "Anna Kathrin Holtwiesche"
+    ],
+    "locator": "OEIS A401045, revision thirty eight, line seven, divisibility theorem with one exception.",
+    "path": "README.md",
+    "prior_credit": "Peer Stelldinger and Anna Kathrin Holtwiesche state and prove the theorem in OEIS A401045. The argument separates the exceptional prime five from the other possible final digits.",
+    "revision": "73336aa9608714a922d99eea59228dc08a7de217",
+    "sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6"
+  },
+  "source_digest": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6",
+  "sources": {
+    "README.md": {
+      "sha256": "f0a6a43af4f9396b394be5eed4e7fe10bc31dbd087880a584fbbb93d3ee6b1c6"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Basic\n\ndef sixRoot (k : ℕ) : Prop :=\n  ∃ p : ℕ, p.Prime ∧ (p + 6).Prime ∧ k ^ 2 = p + (p + 6)\n\ndef wishpool_target_prop : Prop :=\n  sixRoot 4 ∧ (∀ k : ℕ, sixRoot k → 4 ≤ k) ∧\n  (∀ k : ℕ, sixRoot k → k ≠ 4 → 10 ∣ k ∧ 100 ∣ k ^ 2)\n",
+    "state": "preparing",
+    "target_digest": "ae6548211e8b11b8b8a3f3dfa8e8462dab8cb4647d68ef21cb6b5a7269fe3ac7"
+  },
+  "target_id": "proposition"
+}
